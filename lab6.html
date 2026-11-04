@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSC 225 - Lab 6</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="jumbotron">
+            <h1>Cat Facts</h1>
+            <h2>Lab 6 - Consuming a REST API</h2>
+            <p>Click the button to load five cat facts and a new picture.</p>
+        </div>
+        <a href="index.html">Home</a>
+
+        <h2>Picture</h2>
+        <img id="catPicture" src="matrix2.img" alt="Matrix code before loading the cat picture" class="img-fluid" width="500">
+
+        <h2>Facts</h2>
+        <button type="button" class="btn btn-primary" onclick="getCatFacts()">Get Cat Facts</button>
+        <p id="message" role="status"></p>
+
+        <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <th scope="col">factId</th>
+                    <th scope="col">fact</th>
+                </tr>
+            </thead>
+            <tbody id="catFacts"></tbody>
+        </table>
+
+        <hr>
+        <p>November 4, 2026 - Syed Ali</p>
+    </div>
+    <script src="js/lab6.js"></script>
+</body>
+</html>
