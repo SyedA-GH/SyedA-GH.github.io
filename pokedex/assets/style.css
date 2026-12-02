@@ -1,0 +1,57 @@
+:root {
+    --ink: #1e253c;
+    --paper: #f7f5f0;
+    --accent: #9b2142;
+    --muted: #505872;
+    --line: #ddd9e1;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--paper);
+    color: var(--ink);
+}
+.site-header { background: #fff; border-bottom: 1px solid var(--line); }
+.navbar-brand { font-weight: 800; color: var(--ink); }
+a, .api-link { color: var(--accent); }
+.hero {
+    color: white;
+    background: radial-gradient(ellipse at 100% 0%, #963956, transparent 62%), #26203b;
+}
+h1 {
+    font-size: clamp(2.1rem, 5vw, 4rem);
+    font-weight: 800;
+    letter-spacing: -0.055em;
+    line-height: 1.06;
+    margin-bottom: 0.9rem;
+}
+.hero p { color: #f4e8ee; max-width: 35rem; }
+.status { color: var(--muted); }
+.status:empty { margin: 0; }
+.pokemon-card {
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.8rem 0.25rem;
+    border-color: var(--line);
+    border-radius: 1rem;
+    color: var(--ink);
+}
+.pokemon-card:hover { border-color: var(--accent); color: var(--accent); }
+:focus-visible { outline: 3px solid #a52c50; outline-offset: 3px; }
+.entry-number { color: var(--muted); font-weight: 700; font-variant-numeric: tabular-nums; }
+.pokemon-card img { image-rendering: pixelated; }
+.art-panel { display: grid; place-items: center; min-height: 220px; background: #eee5ed; }
+.art-panel img { width: min(100%, 300px); height: auto; }
+.type-badge { background: #f1dce5; color: #6c1936; }
+.description { max-width: 42rem; }
+.facts dt { color: var(--muted); }
+.stats-panel { background: white; border: 1px solid var(--line); }
+.stat-row {
+    display: grid;
+    grid-template-columns: 7rem minmax(0, 1fr) 2rem;
+    align-items: center;
+    gap: 0.5rem;
+}
+.stat-row strong { text-align: right; }
+.stat-row progress { width: 100%; accent-color: var(--accent); }
+.pokemon-name { text-transform: capitalize; }
